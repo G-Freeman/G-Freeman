@@ -1,6 +1,6 @@
 [![G-Freeman — ITStudio, разработка движка](./assets/lab.webp)](https://g-freeman.github.io/ITStudio-public/)
 
-[![Аттрактор Лоренца · Открыть сцену ITStudio в WebGPU](./assets/lorenz-lab.svg)](https://g-freeman.github.io/ITStudio-public/lab/lorenz/)
+[![Аттрактор Лоренца · Открыть 2D-сцену с графами ITStudio](./assets/lorenz-lab.svg)](https://g-freeman.github.io/ITStudio-public/lab/lorenz/)
 
 **Разрабатываю [ITStudio](https://github.com/G-Freeman/ITStudio-public)** — движок и визуальный редактор для 3D-сцен, интерфейсов и интерактивных приложений. Люблю, когда сложную математику можно потрогать мышью. Например, потянуть за точку сплайна и сразу увидеть, как перестраивается вся конструкция.
 
